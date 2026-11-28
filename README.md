@@ -25,6 +25,8 @@ NapCat 是 QQ/OneBot 11 生态中的一种协议端，不是 KarenBot 唯一支�
 
 ### 安装
 
+下载现有安装器 `v2.0.0-alpha`：[Windows x64](https://github.com/CN-BI5UNF/KarenBot-Installer/releases/download/v2.0.0-alpha/KarenBot-Installer.exe) · [Linux x64](https://github.com/CN-BI5UNF/KarenBot-Installer/releases/download/v2.0.0-alpha/KarenBot-Installer-linux-x64) · [Linux ARM64](https://github.com/CN-BI5UNF/KarenBot-Installer/releases/download/v2.0.0-alpha/KarenBot-Installer-linux-arm64) · [SHA256 校验清单](https://github.com/CN-BI5UNF/KarenBot-Installer/releases/download/v2.0.0-alpha/SHA256SUMS.txt)。
+
 **Linux：**下载并校验安装脚本与安装核心，然后选择 GUI 或 WebUI。以下命令固定使用安装器 `v2.0.0-alpha`，并校验两份 SHA256：
 
 ```bash
@@ -37,7 +39,7 @@ bash install.sh --online --frontend webui --tag v2.1.3-alpha
 
 将最后一行的 `webui` 改成 `gui` 可安装原生 GUI。Linux GUI 需要发行版提供 GTK4、libadwaita 和 PyGObject。若网络无法连接 GitHub，可从可信渠道获取同一发行版的 `install.sh`，并按上述 SHA256 校验后运行。
 
-**Windows：**从[安装器 Release](https://github.com/CN-BI5UNF/KarenBot-Installer/releases/tag/v2.0.0-alpha) 下载 `KarenBot-Installer.exe`，启动后选择 GUI 或 WebUI。Windows 原生 GUI 所需 GTK4 运行时会随在线安装包获取。
+**Windows：**启动 `KarenBot-Installer.exe` 后，选择 WebUI 可直接从 KarenBot 发行版安装 `v2.1.3-alpha`。原生 GUI 会安装现有便携包中内置的应用版本；安装后可在「设置 → 更新」中选择 `v2.1.3-alpha`。
 
 **交互式安装：**Linux 可以运行 `bash install.sh` 进入终端向导；也可以省略上面的安装参数，让安装器显示交互菜单。Windows 使用安装器窗口。
 
@@ -53,7 +55,7 @@ bash install.sh --online --frontend webui --tag v2.1.3-alpha
 | --- | --- |
 | `--frontend gui` / `--frontend webui` | 选择原生 GUI 或 WebUI |
 | `--online` | 从 KarenBot Release 在线安装 |
-| `--tag v2.1.3-alpha` | 指定 KarenBot 发行版；省略时自动选择可用版本 |
+| `--tag v2.1.3-alpha` | 指定 Linux 或 Windows WebUI 在线安装的 KarenBot 版本；Windows 原生 GUI 使用便携包中的版本 |
 | `--dir <路径>` | 指定安装目录 |
 | `--source-dir <路径>` | 从本地源码安装，适合开发和离线测试 |
 | `--archive <文件>` | 从本地 tar/zip 安装包安装 |
@@ -118,7 +120,7 @@ bash install.sh --online --frontend webui --tag v2.1.3-alpha
 
 Replace `webui` on the last line with `gui` to install the native GUI. The Linux GUI requires GTK4, libadwaita, and PyGObject from the distribution. If GitHub is unreachable, obtain `install.sh` for the same release through a trusted source and verify it with the SHA256 above before running it.
 
-**Windows:** download `KarenBot-Installer.exe` from the [installer release](https://github.com/CN-BI5UNF/KarenBot-Installer/releases/tag/v2.0.0-alpha), then choose GUI or WebUI in the installer. The Windows native GUI runtime is downloaded with the online package.
+**Windows:** download `KarenBot-Installer.exe` from the [installer release](https://github.com/CN-BI5UNF/KarenBot-Installer/releases/tag/v2.0.0-alpha). Select WebUI to install `v2.1.3-alpha` directly. Native GUI uses the application version in the existing portable bundle; after installation, select `v2.1.3-alpha` under **Settings → Updates**.
 
 **Interactive setup:** run `bash install.sh` on Linux to open the terminal wizard, or omit installation options to use the installer's interactive menu. On Windows, use the installer window.
 
@@ -134,7 +136,7 @@ Replace `webui` on the last line with `gui` to install the native GUI. The Linux
 | --- | --- |
 | `--frontend gui` / `--frontend webui` | Select the native GUI or WebUI |
 | `--online` | Install online from a KarenBot release |
-| `--tag v2.1.3-alpha` | Select a KarenBot release; omit to resolve an available version automatically |
+| `--tag v2.1.3-alpha` | Select the online application release on Linux or for Windows WebUI; Windows native GUI uses the bundle's embedded version |
 | `--dir <path>` | Set the installation directory |
 | `--source-dir <path>` | Install local source for development or offline testing |
 | `--archive <file>` | Install from a local tar/zip archive |
