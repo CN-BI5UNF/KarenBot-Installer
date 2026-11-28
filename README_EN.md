@@ -8,7 +8,13 @@ The installer downloads the application separately. Linux primarily uses the CLI
 
 Current installer: **[v2.0.0-alpha (Latest)](https://github.com/CN-BI5UNF/KarenBot-Installer/releases/latest)**.
 KarenBot and its installer have separate versions. The current application release is
-[v2.1.0-alpha](https://github.com/CN-BI5UNF/KarenBot/releases/tag/v2.1.0-alpha).
+[v2.1.3-alpha](https://github.com/CN-BI5UNF/KarenBot/releases/tag/v2.1.3-alpha), published as the Latest normal release (not a pre-release).
+
+## Backups and restore
+
+KarenBot **Settings → Backup** lets users choose configuration, credentials, chats, RAG, workspace, emoji, provider presets and personas. The page shows each category’s size before backup and in the archive. Incoming workspace media can be excluded.
+
+To restore, choose an archive, select categories, review the archive/current sizes and overwrite counts, then enter the confirmation phrase `恢复备份` and start the restore job. The backend pauses Runtime and creates a rollback archive before applying verified files. Existing files missing from the archive are retained. Backup ZIP files are not encrypted; protect archives containing credential/key material like passwords.
 
 ## Downloads
 
@@ -33,7 +39,7 @@ These links always resolve to the installer **Latest** assets:
 4. Select **Online installation** and **GUI** or **WebUI**, then start installation.
 5. Launch KarenBot from the desktop or Start menu. The installer can also launch, repair, or remove an existing installation.
 
-Windows GUI downloads a portable package with GTK4 included. Its application version is the version embedded when that package was built. After installation, use **Settings → Updates** to select KarenBot `v2.1.0-alpha` if needed. Windows WebUI downloads portable Python when necessary.
+Windows GUI downloads a portable package with GTK4 included. Its application version is the version embedded when that package was built. After installation, use **Settings → Updates** to select KarenBot `v2.1.3-alpha` if needed. Windows WebUI downloads portable Python when necessary.
 
 ### Linux CLI installation
 
@@ -57,11 +63,11 @@ With no arguments, the CLI opens an interactive menu. Choose online installation
 
 ```bash
 # Install WebUI and explicitly select the KarenBot application release
-bash install.sh --online --frontend webui --tag v2.1.0-alpha \
+bash install.sh --online --frontend webui --tag v2.1.3-alpha \
   --dir ~/.local/opt/karenbot
 
 # Install native GUI using the system GTK4 runtime
-bash install.sh --online --frontend gui --tag v2.1.0-alpha \
+bash install.sh --online --frontend gui --tag v2.1.3-alpha \
   --dir ~/.local/opt/karenbot
 ```
 
@@ -183,7 +189,7 @@ See [known issues](docs/known-issues.md) for additional symptoms and solutions.
 |---|---|
 | `--frontend gui\|webui` | Select native GUI or WebUI |
 | `--online` | Install from GitHub Release; default when no local source or archive is supplied |
-| `--tag` | KarenBot application tag, for example `v2.1.0-alpha`; `auto` selects a recent Release with valid `modules.json`, including prereleases; Windows GUI uses its portable package's application version |
+| `--tag` | KarenBot application tag, for example `v2.1.3-alpha`; `auto` selects a recent Release with valid `modules.json`, including prereleases; Windows GUI uses its portable package's application version |
 | `--dir` | Destination; defaults to `~/.local/opt/karenbot` on Linux or `C:\KarenBot` on the Windows system drive |
 | `--source-dir` | Install a local assembled source tree; not supported for Windows native GUI |
 | `--archive` | Install a local tar/zip package, including the Windows portable GUI zip |

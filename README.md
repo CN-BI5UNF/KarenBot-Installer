@@ -1,6 +1,6 @@
 # KarenBot Installer
 
-简体中文 | [English](#english)
+简体中文 | [English](README_EN.md) | [English quick reference](#english)
 
 KarenBot Installer downloads and installs the separately released KarenBot components. It supports the native GTK4 GUI and browser-based WebUI on the operating systems listed below. It is not tied to a single chat connector: NapCat is one of several supported QQ/OneBot implementations.
 
@@ -21,7 +21,7 @@ KarenBot Installer 是独立的安装器仓库。它从 KarenBot 发行版下载
 | 原生 GUI | Linux 使用系统 GTK4/libadwaita/PyGObject；Windows 使用 GTK4 便携运行时 |
 | 聊天接入 | QQ / OneBot 11（NapCat、LLOneBot、Lagrange、go-cqhttp 等）和 Telegram |
 
-NapCat 是 QQ/OneBot 11 生态中的一种协议端，不是 KarenBot 唯一支持的平台。KarenBot 的完整功能和系统要求见[主仓库 README](https://github.com/CN-BI5UNF/KarenBot)。当前推荐安装 KarenBot `v2.1.3-alpha`。
+NapCat 是 QQ/OneBot 11 生态中的一种协议端，不是 KarenBot 唯一支持的平台。KarenBot 的完整功能和系统要求见[主仓库 README](https://github.com/CN-BI5UNF/KarenBot)。当前推荐安装 KarenBot `v2.1.3-alpha`（Latest 普通发行版，非预发布）。
 
 ### 安装
 
@@ -102,7 +102,7 @@ KarenBot Installer is maintained separately from the application repositories. I
 | Native GUI | System GTK4/libadwaita/PyGObject on Linux; portable GTK4 runtime on Windows |
 | Chat integrations | QQ / OneBot 11 (including NapCat, LLOneBot, Lagrange, and go-cqhttp) and Telegram |
 
-NapCat is one QQ/OneBot 11 implementation, not the only chat platform KarenBot supports. See the [main repository README](https://github.com/CN-BI5UNF/KarenBot) for application features and requirements. The recommended KarenBot release is `v2.1.3-alpha`.
+NapCat is one QQ/OneBot 11 implementation, not the only chat platform KarenBot supports. See the [main repository README](https://github.com/CN-BI5UNF/KarenBot) for application features and requirements. The recommended KarenBot release is `v2.1.3-alpha` (Latest normal release, not a pre-release).
 
 ### Install
 
